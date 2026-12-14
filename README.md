@@ -9,10 +9,13 @@ This is a custom NFC business card I designed in KiCad that runs completely with
 
 # Parts List
 
- Component | Footprint 
+ Component | Footprint : 
  ST25DV04K-IER8C3, DFN-8-1EP_3x2mm_P0.5mm | 
+ 
  Current-Limiting Resistor, 0805 (2012Metric) |  
+ 
  Indicator LED, 0805 (2012Metric) | 
+ 
  onn_01x02_piin, PinHeader_1x02_P2.54mm | 
 
 ## What's in This Repo
